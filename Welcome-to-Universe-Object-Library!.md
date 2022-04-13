@@ -13,4 +13,4 @@ This is a small idea we had when we were discussing how far we could stretch the
 The project is Maven built and uses Lombok [(See Project Lombok)](https://projectlombok.org/) to avoid boilerplate code. Directory structure is owner managed and each new addition to the project requires raising an issue.
 
 ## Ok. Where do I sign?
-First things first. We define the rules to be followed [here](https://github.com/RandomCatGit/javaverse/wiki/Rules-of-Javaverse) to keep the library at its best. You can get a glance of what the Javaverse RWO is all about in the [sample gist](https://gist.github.com/RandomCatGit/91153d6ddf78bf602ec8e6ca1bc1c958).
+First things first. We define the rules to be followed [here](https://github.com/RandomCatGit/Universe-Object-Library/wiki/Rules-of-Universe-Object-Library) to keep the library at its best. You can get a glance of what the Javaverse RWO is all about in the [sample gist](https://gist.github.com/RandomCatGit/91153d6ddf78bf602ec8e6ca1bc1c958).
