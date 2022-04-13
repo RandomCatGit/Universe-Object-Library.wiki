@@ -16,7 +16,7 @@
  * --------------------------------------------------------------------------------------------------------------
  * RandomCatGit			Created RWO						18/12/2018
  * AwesomeCoder			Modified property					28/12/2018
- * ProGrammer			New function added					31/12/2018
+ * ProGrammar			New function added					31/12/2018
  */</code></pre>
 (Indentation looks different in sample branch in GitHub but it correct in Eclipse)
 
