@@ -10,4 +10,4 @@ Finally, RWOs is well documented, properly indented and easy to understand and u
 
 # Common properties in RWP!
 
-In some cases, RWOs will have common properties. These common properties can be expressed as an extendable class which is denoted by RWP instead of RWO in its class info block. The main aim of RWP is to reduce redundant code, as it is with one of the properties of the project. You can see an example of RWP in  [SubatomicParticle.java](https://github.com/RandomCatGit/Universe-Object-Library/blob/master/uol/src/main/java/com/uol/matter/atomic_particle/subatomic_particle/SubatomicParticle.java).
+In some cases, RWOs will have common properties. These common properties can be expressed as abstract class which is denoted by RWP instead of RWO in its class info block. The main aim of RWP is to reduce redundant code, as it is with one of the properties of the project. You can see an example of RWP in  [SubatomicParticle.java](https://github.com/RandomCatGit/Universe-Object-Library/blob/master/uol/src/main/java/com/uol/matter/atomic_particle/subatomic_particle/SubatomicParticle.java).
